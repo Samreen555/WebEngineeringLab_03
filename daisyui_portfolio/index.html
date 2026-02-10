@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samreen Farhat | Software Engineer Portfolio</title>
+    
+    <!-- DaisyUI with Tailwind CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'custom-primary': '#6c63ff',
+                        'custom-secondary': '#ff6584',
+                        'custom-accent': '#37cdbe',
+                        'custom-dark': '#333333',
+                        'custom-light': '#f8f9fa',
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'raleway': ['Raleway', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👩‍💻</text></svg>">
+</head>
+<body class="font-poppins bg-base-100">
+    <!-- Navigation -->
+    <nav class="navbar bg-base-100 shadow-lg fixed top-0 z-50 border-b">
+        <div class="container mx-auto px-4">
+            <div class="navbar-start">
+                <a href="#home" class="btn btn-ghost text-xl font-bold">
+                    Samreen<span class="text-custom-primary">Farhat</span>
+                </a>
+            </div>
+            
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 gap-4">
+                    <li><a href="#home" class="font-medium hover:text-custom-primary">Home</a></li>
+                    <li><a href="#about" class="font-medium hover:text-custom-primary">About</a></li>
+                    <li><a href="#skills" class="font-medium hover:text-custom-primary">Skills</a></li>
+                    <li><a href="#projects" class="font-medium hover:text-custom-primary">Projects</a></li>
+                    <li><a href="#experience" class="font-medium hover:text-custom-primary">Experience</a></li>
+                    <li><a href="#certificates" class="font-medium hover:text-custom-primary">Certificates</a></li>
+                    <li><a href="#contact" class="font-medium hover:text-custom-primary">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="navbar-end">
+                <a href="Samreen Farhat_Resume.pdf" download class="btn btn-primary">
+                    <i class="fas fa-download mr-2"></i> Download CV
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen pt-20">
+        <div class="container mx-auto px-4">
+            <div class="hero min-h-[80vh]">
+                <div class="hero-content flex-col lg:flex-row-reverse gap-12">
+                    <!-- Profile Image -->
+                    <div class="lg:w-1/2">
+                        <div class="avatar">
+                            <div class="w-64 h-64 lg:w-80 lg:h-80 rounded-full bg-gradient-to-r from-custom-primary to-custom-secondary flex items-center justify-center shadow-2xl">
+                                <i class="fas fa-laptop-code text-white text-7xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Hero Text -->
+                    <div class="lg:w-1/2">
+                        <h1 class="text-4xl lg:text-5xl font-bold font-raleway mb-4">
+                            Hi, I'm <span class="text-custom-primary">Samreen Farhat</span>
+                        </h1>
+                        <h2 class="text-2xl lg:text-3xl font-semibold text-gray-600 mb-6">
+                            Software Engineering Student & Developer
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-8">
+                            Passionate about building functional software, learning new technologies, 
+                            and contributing to innovative projects. Skilled in full-stack development, 
+                            game design, and system programming.
+                        </p>
+                        
+                        <div class="flex flex-wrap gap-4">
+                            <a href="#projects" class="btn btn-primary btn-lg">
+                                <i class="fas fa-code mr-2"></i> View Projects
+                            </a>
+                            <a href="#contact" class="btn btn-outline btn-primary btn-lg">
+                                <i class="fas fa-envelope mr-2"></i> Contact Me
+                            </a>
+                        </div>
+                        
+                        <!-- Quick Info -->
+                        <div class="mt-12 grid grid-cols-2 gap-6">
+                            <div class="flex items-center gap-3 p-4 bg-base-200 rounded-lg">
+                                <div class="w-12 h-12 bg-custom-primary/10 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-graduation-cap text-custom-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold">B.S. Software Engineering</p>
+                                    <p class="text-sm text-gray-500">Bahria University</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 p-4 bg-base-200 rounded-lg">
+                                <div class="w-12 h-12 bg-custom-primary/10 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-map-marker-alt text-custom-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold">Islamabad, Pakistan</p>
+                                    <p class="text-sm text-gray-500">Available for Remote Work</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 font-raleway">
+                About <span class="text-custom-primary">Me</span>
+            </h2>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- About Text -->
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body">
+                        <h3 class="card-title text-2xl mb-4 flex items-center gap-2">
+                            <i class="fas fa-user-circle text-custom-primary"></i>
+                            Career Summary
+                        </h3>
+                        <p class="mb-4 text-gray-600">
+                            Software Engineering student with hands-on experience in full-stack development, 
+                            game design, and system programming. Skilled in Python, C++, Flask, MySQL, 
+                            HTML/CSS, JavaScript, and SFML, with a strong foundation in object-oriented 
+                            programming, problem-solving, and system design.
+                        </p>
+                        <p class="mb-6 text-gray-600">
+                            Passionate about building functional software, learning new technologies, 
+                            and contributing to innovative projects. Eager to apply technical skills and 
+                            creative problem-solving in a software development or cybersecurity role.
+                        </p>
+                        
+                        <!-- Contact Info -->
+                        <div class="space-y-4 mt-6">
+                            <div class="flex items-center gap-4 p-3 bg-base-200 rounded-lg">
+                                <div class="w-10 h-10 bg-custom-primary/10 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-envelope text-custom-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold">Email</p>
+                                    <p class="text-gray-600">farhatsamreen8@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 bg-base-200 rounded-lg">
+                                <div class="w-10 h-10 bg-custom-primary/10 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-phone text-custom-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold">Phone</p>
+                                    <p class="text-gray-600">03208254148</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 bg-base-200 rounded-lg">
+                                <div class="w-10 h-10 bg-custom-primary/10 rounded-full flex items-center justify-center">
+                                    <i class="fab fa-linkedin text-custom-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold">LinkedIn</p>
+                                    <a href="https://www.linkedin.com/in/samreen-farhat-2275972a4" 
+                                       target="_blank" 
+                                       class="text-gray-600 hover:text-custom-primary">
+                                        linkedin.com/in/samreen-farhat
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skills -->
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body">
+                        <h3 class="card-title text-2xl mb-4 flex items-center gap-2">
+                            <i class="fas fa-code text-custom-primary"></i>
+                            Technical Skills
+                        </h3>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="font-bold mb-2">Programming Languages</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="badge badge-primary badge-lg">Python</span>
+                                    <span class="badge badge-primary badge-lg">C++</span>
+                                    <span class="badge badge-primary badge-lg">JavaScript</span>
+                                    <span class="badge badge-primary badge-lg">HTML/CSS</span>
+                                    <span class="badge badge-primary badge-lg">SQL</span>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-bold mb-2">Frameworks & Libraries</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="badge badge-secondary badge-lg">Flask</span>
+                                    <span class="badge badge-secondary badge-lg">SFML</span>
+                                    <span class="badge badge-secondary badge-lg">ASP.NET Core</span>
+                                    <span class="badge badge-secondary badge-lg">Spring Boot</span>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-bold mb-2">Tools & Platforms</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="badge badge-accent badge-lg">Git</span>
+                                    <span class="badge badge-accent badge-lg">MySQL</span>
+                                    <span class="badge badge-accent badge-lg">VS Code</span>
+                                    <span class="badge badge-accent badge-lg">Visual Studio</span>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-bold mb-2">AI Tools</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="badge badge-success badge-lg">ChatGPT</span>
+                                    <span class="badge badge-success badge-lg">Copilot</span>
+                                    <span class="badge badge-success badge-lg">Gemini</span>
+                                    <span class="badge badge-success badge-lg">DeepSeek</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 font-raleway">
+                Areas of <span class="text-custom-primary">Expertise</span>
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Skill 1 -->
+                <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="card-body items-center text-center">
+                        <div class="w-16 h-16 bg-custom-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-code text-custom-primary text-2xl"></i>
+                        </div>
+                        <h3 class="card-title mb-2">Full-Stack Development</h3>
+                        <p class="text-gray-600">Building end-to-end web applications with modern technologies</p>
+                    </div>
+                </div>
+                
+                <!-- Skill 2 -->
+                <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="card-body items-center text-center">
+                        <div class="w-16 h-16 bg-custom-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-gamepad text-custom-primary text-2xl"></i>
+                        </div>
+                        <h3 class="card-title mb-2">Game Design & Logic</h3>
+                        <p class="text-gray-600">Creating interactive games with graphics and complex logic</p>
+                    </div>
+                </div>
+                
+                <!-- Skill 3 -->
+                <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="card-body items-center text-center">
+                        <div class="w-16 h-16 bg-custom-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-cogs text-custom-primary text-2xl"></i>
+                        </div>
+                        <h3 class="card-title mb-2">Object-Oriented Programming</h3>
+                        <p class="text-gray-600">Strong foundation in OOP principles for scalable software</p>
+                    </div>
+                </div>
+                
+                <!-- Skill 4 -->
+                <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="card-body items-center text-center">
+                        <div class="w-16 h-16 bg-custom-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-project-diagram text-custom-primary text-2xl"></i>
+                        </div>
+                        <h3 class="card-title mb-2">System Design</h3>
+                        <p class="text-gray-600">Designing and simulating enterprise networks and systems</p>
+                    </div>
+                </div>
+                
+                <!-- Skill 5 -->
+                <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="card-body items-center text-center">
+                        <div class="w-16 h-16 bg-custom-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-lightbulb text-custom-primary text-2xl"></i>
+                        </div>
+                        <h3 class="card-title mb-2">Problem Solving</h3>
+                        <p class="text-gray-600">Analyzing and solving complex technical challenges</p>
+                    </div>
+                </div>
+                
+                <!-- Skill 6 -->
+                <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="card-body items-center text-center">
+                        <div class="w-16 h-16 bg-custom-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-users text-custom-primary text-2xl"></i>
+                        </div>
+                        <h3 class="card-title mb-2">Project Collaboration</h3>
+                        <p class="text-gray-600">Working effectively in team environments</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 font-raleway">
+                Featured <span class="text-custom-primary">Projects</span>
+            </h2>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl transition-all duration-300">
+                    <figure class="px-4 pt-4">
+                        <div class="w-full h-48 bg-gradient-to-r from-custom-primary to-custom-secondary rounded-xl flex items-center justify-center">
+                            <i class="fas fa-globe-americas text-white text-5xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-xl">HelloWorld - Geography & Culture Learning Game</h3>
+                        <div class="flex flex-wrap gap-2 my-2">
+                            <div class="badge badge-primary">ASP.NET Core</div>
+                            <div class="badge badge-primary">JavaScript</div>
+                            <div class="badge badge-primary">SQLite</div>
+                        </div>
+                        <p class="text-gray-600">Educational web app with gamified geography quizzes, interactive flag puzzles, and global leaderboard.</p>
+                        <div class="card-actions mt-4">
+                            <button class="btn btn-primary btn-sm">
+                                <i class="fas fa-external-link-alt mr-2"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl transition-all duration-300">
+                    <figure class="px-4 pt-4">
+                        <div class="w-full h-48 bg-gradient-to-r from-custom-secondary to-purple-500 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-shopping-cart text-white text-5xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-xl">Wonderland Toystore - Full-Stack E-Commerce Platform</h3>
+                        <div class="flex flex-wrap gap-2 my-2">
+                            <div class="badge badge-secondary">Java</div>
+                            <div class="badge badge-secondary">Spring Boot</div>
+                            <div class="badge badge-secondary">REST API</div>
+                        </div>
+                        <p class="text-gray-600">Object-oriented web application with inventory management, smart recommendations, and email automation.</p>
+                        <div class="card-actions mt-4">
+                            <button class="btn btn-secondary btn-sm">
+                                <i class="fas fa-external-link-alt mr-2"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl transition-all duration-300">
+                    <figure class="px-4 pt-4">
+                        <div class="w-full h-48 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-network-wired text-white text-5xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-xl">Enterprise Network Design & Simulation</h3>
+                        <div class="flex flex-wrap gap-2 my-2">
+                            <div class="badge badge-accent">Cisco Packet Tracer</div>
+                            <div class="badge badge-accent">VLAN</div>
+                            <div class="badge badge-accent">DHCP</div>
+                        </div>
+                        <p class="text-gray-600">Multi-site enterprise network with VLAN segmentation, Inter-VLAN routing, and WAN connectivity.</p>
+                        <div class="card-actions mt-4">
+                            <button class="btn btn-accent btn-sm">
+                                <i class="fas fa-external-link-alt mr-2"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl transition-all duration-300">
+                    <figure class="px-4 pt-4">
+                        <div class="w-full h-48 bg-gradient-to-r from-pink-500 to-red-500 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-chess-board text-white text-5xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title text-xl">SFML-Based Chess Game</h3>
+                        <div class="flex flex-wrap gap-2 my-2">
+                            <div class="badge badge-primary">C++</div>
+                            <div class="badge badge-primary">SFML</div>
+                            <div class="badge badge-primary">Game Development</div>
+                        </div>
+                        <p class="text-gray-600">Interactive chess game with graphical interface, move validation, and game state management.</p>
+                        <div class="card-actions mt-4">
+                            <button class="btn btn-primary btn-sm">
+                                <i class="fas fa-external-link-alt mr-2"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="btn btn-outline btn-primary">
+                    <i class="fas fa-arrow-right mr-2"></i> View All Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 font-raleway">
+                Professional <span class="text-custom-primary">Experience</span>
+            </h2>
+            
+            <div class="space-y-8">
+                <!-- Experience 1 -->
+                <div class="card bg-base-100 shadow-md">
+                    <div class="card-body">
+                        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                            <h3 class="card-title text-xl">Technical Team Member</h3>
+                            <div class="badge badge-primary badge-lg">OCT 2025 - PRESENT</div>
+                        </div>
+                        <h4 class="text-lg font-semibold text-custom-primary mb-2">MLSA Chapter - BSEAS Islamabad</h4>
+                        <p class="text-gray-600">Collaborate on organizing technical workshops and developer community events to promote software engineering and cybersecurity awareness. Assist in creating and delivering educational content for students and aspiring developers.</p>
+                    </div>
+                </div>
+                
+                <!-- Experience 2 -->
+                <div class="card bg-base-100 shadow-md">
+                    <div class="card-body">
+                        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                            <h3 class="card-title text-xl">Siemens Mobility Project Manager Job Simulation</h3>
+                            <div class="badge badge-secondary badge-lg">FEB 2026</div>
+                        </div>
+                        <h4 class="text-lg font-semibold text-custom-primary mb-2">Forage</h4>
+                        <p class="text-gray-600">Developed comprehensive key performance indicators (KPIs) for an urban rail expansion project, focusing on technical feasibility, environmental sustainability, and community acceptance metrics. Created and managed detailed project dashboards using Microsoft Excel.</p>
+                    </div>
+                </div>
+                
+                <!-- Experience 3 -->
+                <div class="card bg-base-100 shadow-md">
+                    <div class="card-body">
+                        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                            <h3 class="card-title text-xl">Vista Equity Partners AI in Action Job Simulation</h3>
+                            <div class="badge badge-accent badge-lg">FEB 2026</div>
+                        </div>
+                        <h4 class="text-lg font-semibold text-custom-primary mb-2">Forage</h4>
+                        <p class="text-gray-600">Completed a job simulation involving prompt engineering and GenAI workflow automation. Applied Vista's four-part prompt framework to synthesize customer NPS survey feedback into executive-ready insights, improving clarity and relevance of outputs by >50%.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Education -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold text-center mb-8 font-raleway">Education</h3>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="card bg-base-100 shadow-md">
+                        <div class="card-body items-center text-center">
+                            <div class="w-12 h-12 bg-custom-primary/10 rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-university text-custom-primary text-xl"></i>
+                            </div>
+                            <h4 class="font-bold text-lg">Bachelor of Software Engineering</h4>
+                            <p class="text-custom-primary font-medium">Bahria University, Islamabad</p>
+                            <p class="text-sm text-gray-500">September 2023 - September 2027 (Expected)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card bg-base-100 shadow-md">
+                        <div class="card-body items-center text-center">
+                            <div class="w-12 h-12 bg-custom-primary/10 rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-school text-custom-primary text-xl"></i>
+                            </div>
+                            <h4 class="font-bold text-lg">Intermediate in Computer Science (ICS)</h4>
+                            <p class="text-custom-primary font-medium">Bahria College Zafar Campus, Islamabad</p>
+                            <p class="text-sm text-gray-500">August 2021 - July 2023</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card bg-base-100 shadow-md">
+                        <div class="card-body items-center text-center">
+                            <div class="w-12 h-12 bg-custom-primary/10 rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-graduation-cap text-custom-primary text-xl"></i>
+                            </div>
+                            <h4 class="font-bold text-lg">Matriculation (Science)</h4>
+                            <p class="text-custom-primary font-medium">Bahria College Zafar Campus, Islamabad</p>
+                            <p class="text-sm text-gray-500">August 2019 - July 2021</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section - ALL CERTIFICATES INCLUDED -->
+    <section id="certificates" class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 font-raleway">
+                Certifications & <span class="text-custom-primary">Courses</span>
+            </h2>
+            <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">
+                Professional certifications and courses in AI, cybersecurity, programming, and productivity tools
+            </p>
+            
+            <!-- AI & Tech Certificates -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-center">AI & Technology Certificates</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Google AI Essentials -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-robot text-blue-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Google AI Essentials</h4>
+                                    <p class="text-sm text-gray-500">Google • Feb 2026</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Gained foundational understanding of Artificial Intelligence concepts and applications. Learned to maximize productivity using AI tools for content creation, analysis, and automation.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Generative AI Studio -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-magic text-purple-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Introduction to Generative AI Studio</h4>
+                                    <p class="text-sm text-gray-500">Simplelearn • Jan 2026</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Learned core concepts of Generative AI models and content generation workflows. Gained hands-on exposure to AI studios/platforms for testing generative outputs.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Foundations of Cybersecurity -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-shield-alt text-green-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Foundations of Cybersecurity</h4>
+                                    <p class="text-sm text-gray-500">Coursera • Dec 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Learned core cybersecurity concepts including threats, vulnerabilities, and risks. Studied common cyber attacks such as phishing, malware, and social engineering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Programming & Development -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-center">Programming & Development</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Python Programming -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center">
+                                    <i class="fab fa-python text-yellow-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Python Programming Fundamentals</h4>
+                                    <p class="text-sm text-gray-500">Microsoft • Mar 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Learned Python syntax, variables, data types, and control structures. Worked with functions, loops, and basic data structures. Applied Python for problem-solving and automation.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- CRM with HubSpot -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-users text-orange-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Introduction to CRM with HubSpot</h4>
+                                    <p class="text-sm text-gray-500">Coursera • Jan 2026</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Learned fundamentals of Customer Relationship Management (CRM) systems. Managed contacts, leads, and customer pipelines using HubSpot CRM.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Gamification Learning -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-pink-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-gamepad text-pink-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Gamification Learning with Genially</h4>
+                                    <p class="text-sm text-gray-500">Coursera • Jan 2026</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Learned principles of gamification and interactive learning design. Designed engaging educational content using Genially. Applied game mechanics to improve user engagement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Business & Productivity -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-center">Business & Productivity</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Investment Risk Management -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-chart-line text-teal-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Investment Risk Management</h4>
+                                    <p class="text-sm text-gray-500">Coursera • Apr 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Learned fundamentals of financial and investment risk. Understood risk assessment, diversification, and mitigation strategies. Applied decision-making concepts under uncertainty.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Microsoft Excel -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-file-excel text-green-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Getting Started with Microsoft Excel</h4>
+                                    <p class="text-sm text-gray-500">Coursera • Apr 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Worked with spreadsheets, formulas, and basic functions. Performed data formatting, sorting, and filtering. Created simple charts and tables for data analysis.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Microsoft PowerPoint -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-presentation text-red-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Microsoft PowerPoint</h4>
+                                    <p class="text-sm text-gray-500">Coursera • Apr 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Created professional and well-structured presentations. Used layouts, themes, transitions, and animations effectively. Applied visual storytelling techniques.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Design & Creative -->
+            <div>
+                <h3 class="text-2xl font-bold mb-6 text-center">Design & Creative</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Canva Invitations -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-envelope-open-text text-purple-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">How to Make Invitations Using Canva</h4>
+                                    <p class="text-sm text-gray-500">Coursera • Apr 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Designed creative and professional digital invitations. Used Canva templates, typography, color palettes, and layouts. Exported designs for both print and digital platforms.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Canva Presentations -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-desktop text-blue-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">How to Create Presentations Using Canva</h4>
+                                    <p class="text-sm text-gray-500">Coursera • Apr 2025</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm">Designed visually engaging presentations using Canva. Applied branding elements, icons, animations, and layouts. Structured slides for clarity, audience engagement, and impact.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Additional Space for Future -->
+                    <div class="card bg-base-100 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="card-body items-center justify-center text-center">
+                            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mb-3">
+                                <i class="fas fa-plus text-gray-600 text-xl"></i>
+                            </div>
+                            <h4 class="font-bold">More Certifications</h4>
+                            <p class="text-gray-600 text-sm">Currently pursuing additional certifications in cloud computing and machine learning.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 font-raleway">
+                Personal <span class="text-custom-primary">Interests</span>
+            </h2>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="badge badge-lg badge-primary badge-outline p-4">
+                    <i class="fas fa-gamepad mr-2"></i> Game Design & Development
+                </div>
+                <div class="badge badge-lg badge-secondary badge-outline p-4">
+                    <i class="fas fa-book-open mr-2"></i> Interactive Storytelling
+                </div>
+                <div class="badge badge-lg badge-accent badge-outline p-4">
+                    <i class="fas fa-code mr-2"></i> Learning New Programming Languages
+                </div>
+                <div class="badge badge-lg badge-success badge-outline p-4">
+                    <i class="fab fa-github mr-2"></i> Open-Source Contribution
+                </div>
+                <div class="badge badge-lg badge-warning badge-outline p-4">
+                    <i class="fas fa-pen-nib mr-2"></i> Creative Writing
+                </div>
+                <div class="badge badge-lg badge-info badge-outline p-4">
+                    <i class="fas fa-blog mr-2"></i> Technology Blogging
+                </div>
+                <div class="badge badge-lg badge-error badge-outline p-4">
+                    <i class="fas fa-brain mr-2"></i> AI & Machine Learning Applications
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 font-raleway">
+                Get In <span class="text-custom-primary">Touch</span>
+            </h2>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Contact Info -->
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body">
+                        <h3 class="card-title text-2xl mb-4">Contact Information</h3>
+                        <p class="mb-6 text-gray-600">I'm always open to discussing new opportunities, interesting projects, or potential collaborations.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4 p-4 bg-base-200 rounded-lg">
+                                <div class="w-12 h-12 bg-custom-primary/10 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-envelope text-custom-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Email</h4>
+                                    <p class="text-gray-600">farhatsamreen8@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-4 p-4 bg-base-200 rounded-lg">
+                                <div class="w-12 h-12 bg-custom-primary/10 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-phone text-custom-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Phone</h4>
+                                    <p class="text-gray-600">03208254148</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-4 p-4 bg-base-200 rounded-lg">
+                                <div class="w-12 h-12 bg-custom-primary/10 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-map-marker-alt text-custom-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Location</h4>
+                                    <p class="text-gray-600">Islamabad, Pakistan</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Social Links -->
+                        <div class="mt-8">
+                            <h4 class="font-bold mb-4">Connect with me</h4>
+                            <div class="flex gap-4">
+                                <a href="https://www.linkedin.com/in/samreen-farhat-2275972a4" 
+                                   target="_blank" 
+                                   class="btn btn-circle btn-primary">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="mailto:farhatsamreen8@gmail.com" 
+                                   class="btn btn-circle btn-secondary">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                                <button class="btn btn-circle btn-accent">
+                                    <i class="fab fa-github"></i>
+                                </button>
+                                <button class="btn btn-circle btn-success">
+                                    <i class="fab fa-twitter"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body">
+                        <h3 class="card-title text-2xl mb-4">Send a Message</h3>
+                        
+                        <form class="space-y-4">
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text font-medium">Name</span>
+                                </label>
+                                <input type="text" placeholder="Your name" class="input input-bordered w-full" required>
+                            </div>
+                            
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text font-medium">Email</span>
+                                </label>
+                                <input type="email" placeholder="Your email" class="input input-bordered w-full" required>
+                            </div>
+                            
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text font-medium">Subject</span>
+                                </label>
+                                <input type="text" placeholder="Subject" class="input input-bordered w-full" required>
+                            </div>
+                            
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text font-medium">Message</span>
+                                </label>
+                                <textarea class="textarea textarea-bordered h-32" placeholder="Your message..." required></textarea>
+                            </div>
+                            
+                            <div class="form-control mt-6">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane mr-2"></i> Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-base-300 text-base-content p-10">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <a href="#home" class="text-2xl font-bold">
+                        Samreen<span class="text-custom-primary">Farhat</span>
+                    </a>
+                    <p class="mt-2 text-gray-600">Software Engineering Student & Full-Stack Developer</p>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <a href="#home" class="link link-hover hover:text-custom-primary">Home</a>
+                    <a href="#about" class="link link-hover hover:text-custom-primary">About</a>
+                    <a href="#projects" class="link link-hover hover:text-custom-primary">Projects</a>
+                    <a href="#certificates" class="link link-hover hover:text-custom-primary">Certificates</a>
+                    <a href="#contact" class="link link-hover hover:text-custom-primary">Contact</a>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Contact</h4>
+                    <p class="text-gray-600">farhatsamreen8@gmail.com</p>
+                    <p class="text-gray-600">03208254148</p>
+                    <p class="text-gray-600">Islamabad, Pakistan</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-base-300 mt-8 pt-6 text-center">
+                <p class="text-gray-600">&copy; 2026 Samreen Farhat. All rights reserved.</p>
+                <p class="text-gray-500 text-sm mt-2">Software Engineering Student | Bahria University</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" 
+            class="btn btn-circle btn-primary fixed bottom-6 right-6 shadow-lg z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+</body>
+</html>
